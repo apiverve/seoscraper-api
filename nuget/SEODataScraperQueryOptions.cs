@@ -11,7 +11,7 @@ namespace APIVerve.API.SEODataScraper
     public class SEODataScraperQueryOptions
     {
         /// <summary>
-        /// The URL of the web page to scrape SEO data from
+        /// The URL of the web page to scrape SEO data from (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
