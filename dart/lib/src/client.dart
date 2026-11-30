@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/seoscraper?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [url] (required) - The URL of the web page to scrape SEO data from [format: url]
+/// * [url] (required) - The URL of the web page to scrape SEO data from (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
 class SeoscraperClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class SeoscraperClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'url': ValidationRule(type: 'string', required: true, format: 'url'),
+    'url': ValidationRule(type: 'string', required: true),
   };
 
   SeoscraperClient(this.apiKey, {

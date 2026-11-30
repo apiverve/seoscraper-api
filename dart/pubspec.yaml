@@ -1,6 +1,6 @@
 name: apiverve_seoscraper
 description: "SEO Data Scraper parses any public URL to collect title tags, meta descriptions, robots directives, and Open Graph or Twitter card previews. Paid plans add canonical URLs to verify indexing rules."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/seoscraper?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/seoscraper-api/tree/main/dart
 

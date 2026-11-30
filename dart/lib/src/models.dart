@@ -62,17 +62,17 @@ class SeoscraperData {
   String? keywords;
   String? author;
   String? canonical;
-  String? og:title;
-  String? og:description;
-  String? og:image;
-  String? og:url;
-  String? og:type;
-  String? og:siteName;
-  String? twitter:card;
-  String? twitter:title;
-  String? twitter:description;
-  String? twitter:image;
-  String? twitter:site;
+  String? ogTitle;
+  String? ogDescription;
+  String? ogImage;
+  String? ogUrl;
+  String? ogType;
+  String? ogSiteName;
+  String? twitterCard;
+  String? twitterTitle;
+  String? twitterDescription;
+  String? twitterImage;
+  String? twitterSite;
   String? robots;
   String? viewport;
   String? charset;
@@ -86,17 +86,17 @@ class SeoscraperData {
     this.keywords,
     this.author,
     this.canonical,
-    this.og:title,
-    this.og:description,
-    this.og:image,
-    this.og:url,
-    this.og:type,
-    this.og:siteName,
-    this.twitter:card,
-    this.twitter:title,
-    this.twitter:description,
-    this.twitter:image,
-    this.twitter:site,
+    this.ogTitle,
+    this.ogDescription,
+    this.ogImage,
+    this.ogUrl,
+    this.ogType,
+    this.ogSiteName,
+    this.twitterCard,
+    this.twitterTitle,
+    this.twitterDescription,
+    this.twitterImage,
+    this.twitterSite,
     this.robots,
     this.viewport,
     this.charset,
@@ -111,17 +111,17 @@ class SeoscraperData {
       keywords: json['keywords'],
       author: json['author'],
       canonical: json['canonical'],
-      og:title: json['og:title'],
-      og:description: json['og:description'],
-      og:image: json['og:image'],
-      og:url: json['og:url'],
-      og:type: json['og:type'],
-      og:siteName: json['og:site_name'],
-      twitter:card: json['twitter:card'],
-      twitter:title: json['twitter:title'],
-      twitter:description: json['twitter:description'],
-      twitter:image: json['twitter:image'],
-      twitter:site: json['twitter:site'],
+      ogTitle: json['og:title'],
+      ogDescription: json['og:description'],
+      ogImage: json['og:image'],
+      ogUrl: json['og:url'],
+      ogType: json['og:type'],
+      ogSiteName: json['og:site_name'],
+      twitterCard: json['twitter:card'],
+      twitterTitle: json['twitter:title'],
+      twitterDescription: json['twitter:description'],
+      twitterImage: json['twitter:image'],
+      twitterSite: json['twitter:site'],
       robots: json['robots'],
       viewport: json['viewport'],
       charset: json['charset'],
