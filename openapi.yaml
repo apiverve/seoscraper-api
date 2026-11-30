@@ -89,7 +89,10 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the web page to scrape SEO data from
+                  description: >-
+                    The URL of the web page to scrape SEO data from (a full URL
+                    or a bare domain such as example.com; https:// is assumed
+                    when no scheme is given)
               required:
                 - url
 components:
