@@ -4,6 +4,6 @@ require_relative "apiverve_seoscraper/client"
 
 module APIVerve
   module Seoscraper
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
